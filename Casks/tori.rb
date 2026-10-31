@@ -1,14 +1,14 @@
 cask "tori" do
-  version "2.0.0"
+  version "1.7.2"
 
   on_arm do
     url "https://github.com/SodiqOgundairo/homebrew-tori/releases/download/v#{version}/tori-mac-arm64.zip"
-    sha256 "9653bf5e9f982ed4fccbc2cad2259b6d0fd4b7336af1f0e024f9fcde61406d2f"
+    sha256 "f670c2977763f450aa2c318531a68d0f2e7b21a9d7f0a5e54fec7f78766cbe62"
   end
 
   on_intel do
     url "https://github.com/SodiqOgundairo/homebrew-tori/releases/download/v#{version}/tori-mac-x64.zip"
-    sha256 "4fcb2f69461f97d27d3ca00945faf49819d816f7bd65e0b3a04381c72eb11f11"
+    sha256 "87b17759c48d7c84efd156c87ea2e41cfee3b86df85bee41b53b81314f7e9e1c"
   end
 
   name "Tori"
